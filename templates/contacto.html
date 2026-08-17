@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block title %}Contáctanos — NovaByte Technologies{% endblock %}
+
+{% block content %}
+<section id="contacto" class="bg-navy light:bg-white text-silver-light light:text-navy px-4 sm:px-8 py-20 transition-colors duration-300">
+    <h2 class="text-3xl font-bold text-center mb-2" data-i18n="contact_title">Contáctanos</h2>
+    <p class="text-silver light:text-navy/70 text-center max-w-xl mx-auto mb-12" data-i18n="contact_subtitle">
+        En NovaByte estamos comprometidos a brindarle la mejor asesoría tecnológica que su empresa está buscando.
+        Complete el formulario y uno de nuestros operadores se pondrá en contacto con usted a la brevedad.
+    </p>
+
+    <div class="max-w-3xl mx-auto bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-3xl p-6 sm:p-10 shadow-xl">
+
+        <div id="form-success" class="hidden bg-cyan/10 border border-cyan/40 text-cyan rounded-lg px-5 py-4 mb-6 text-sm" data-i18n="contact_success">
+            ¡Gracias por contactarnos! Un asesor se comunicará contigo pronto.
+        </div>
+
+        <form id="contact-form">
+            <div class="flex items-center gap-3 mb-5">
+                <span class="h-px w-6 bg-cyan/50"></span>
+                <span class="text-xs tracking-widest text-cyan light:text-primary font-semibold uppercase" data-i18n="contact_section_personal">Datos Personales</span>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                <input type="text" placeholder="Nombres *" required class="w-full bg-white/5 light:bg-white border border-silver/20 light:border-navy/20 rounded-full px-5 py-3 text-silver-light light:text-navy placeholder-silver light:placeholder-navy/40 focus:outline-none focus:border-cyan light:focus:border-primary" data-i18n-placeholder="contact_ph_nombres">
+                <input type="text" placeholder="Apellidos" class="w-full bg-white/5 light:bg-white border border-silver/20 light:border-navy/20 rounded-full px-5 py-3 text-silver-light light:text-navy placeholder-silver light:placeholder-navy/40 focus:outline-none focus:border-cyan light:focus:border-primary" data-i18n-placeholder="contact_ph_apellidos">
+                <input type="text" placeholder="Empresa (opcional)" class="w-full bg-white/5 light:bg-white border border-silver/20 light:border-navy/20 rounded-full px-5 py-3 text-silver-light light:text-navy placeholder-silver light:placeholder-navy/40 focus:outline-none focus:border-cyan light:focus:border-primary" data-i18n-placeholder="contact_ph_empresa">
+                <input type="text" placeholder="Cargo" class="w-full bg-white/5 light:bg-white border border-silver/20 light:border-navy/20 rounded-full px-5 py-3 text-silver-light light:text-navy placeholder-silver light:placeholder-navy/40 focus:outline-none focus:border-cyan light:focus:border-primary" data-i18n-placeholder="contact_ph_cargo">
+            </div>
+
+            <div class="flex items-center gap-3 mb-5">
+                <span class="h-px w-6 bg-cyan/50"></span>
+                <span class="text-xs tracking-widest text-cyan light:text-primary font-semibold uppercase" data-i18n="contact_section_query">Contacto y Consulta</span>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4 mb-6">
+                <input type="email" placeholder="Correo electrónico" class="w-full bg-white/5 light:bg-white border border-silver/20 light:border-navy/20 rounded-full px-5 py-3 text-silver-light light:text-navy placeholder-silver light:placeholder-navy/40 focus:outline-none focus:border-cyan light:focus:border-primary" data-i18n-placeholder="contact_ph_correo">
+                <input type="tel" placeholder="Teléfono *" required class="w-full bg-white/5 light:bg-white border border-silver/20 light:border-navy/20 rounded-full px-5 py-3 text-silver-light light:text-navy placeholder-silver light:placeholder-navy/40 focus:outline-none focus:border-cyan light:focus:border-primary" data-i18n-placeholder="contact_ph_telefono">
+            </div>
+            <textarea placeholder="Escribe tu consulta aquí..." rows="4" class="w-full bg-white/5 light:bg-white border border-silver/20 light:border-navy/20 rounded-2xl px-5 py-4 text-silver-light light:text-navy placeholder-silver light:placeholder-navy/40 focus:outline-none focus:border-cyan light:focus:border-primary mb-8" data-i18n-placeholder="contact_ph_mensaje"></textarea>
+
+            <div class="text-center">
+                <button type="submit" class="inline-flex items-center gap-2 bg-primary text-silver-light light:text-white px-10 py-3.5 rounded-full font-semibold hover:bg-cyan transition btn-lift">
+                    <span data-i18n="contact_submit">Enviar mensaje</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+                <p class="text-xs text-silver light:text-navy/50 mt-4 flex items-center justify-center gap-1.5">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    <span data-i18n="contact_privacy">Privacidad y seguridad garantizada</span>
+                </p>
+            </div>
+        </form>
+    </div>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-5 max-w-5xl mx-auto mt-12">
+        <div class="bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-2xl p-6 text-center hover:border-cyan/40 light:hover:border-cyan/50 transition">
+            <div class="w-12 h-12 mx-auto rounded-xl bg-cyan/10 flex items-center justify-center mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <p class="text-[11px] tracking-widest text-silver light:text-navy/50 font-semibold mb-2" data-i18n="contact_card_ubicacion">UBICACIÓN</p>
+            <p class="text-sm font-semibold text-silver-light light:text-navy" data-i18n="contact_ubicacion_val">San Vicente, Cañete<br>Lima, Perú</p>
+        </div>
+
+        <div class="bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-2xl p-6 text-center hover:border-cyan/40 light:hover:border-cyan/50 transition">
+            <div class="w-12 h-12 mx-auto rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E6FD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <p class="text-[11px] tracking-widest text-silver light:text-navy/50 font-semibold mb-2" data-i18n="contact_card_telefono">TELÉFONO</p>
+            <p class="text-sm font-semibold text-silver-light light:text-navy" data-i18n="contact_telefono_val">+51 987 654 321<br>Atención inmediata</p>
+        </div>
+
+        <div class="bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-2xl p-6 text-center hover:border-cyan/40 light:hover:border-cyan/50 transition">
+            <div class="w-12 h-12 mx-auto rounded-xl bg-silver/10 flex items-center justify-center mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            </div>
+            <p class="text-[11px] tracking-widest text-silver light:text-navy/50 font-semibold mb-2" data-i18n="contact_card_correo">CORREO</p>
+            <p class="text-sm font-semibold text-silver-light light:text-navy" data-i18n="contact_correo_val">informes@novabyte.pe<br>Respuesta en 24h</p>
+        </div>
+
+        <div class="bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-2xl p-6 text-center hover:border-cyan/40 light:hover:border-cyan/50 transition">
+            <div class="w-12 h-12 mx-auto rounded-xl bg-cyan/10 flex items-center justify-center mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <p class="text-[11px] tracking-widest text-silver light:text-navy/50 font-semibold mb-2" data-i18n="contact_card_horario">HORARIO</p>
+            <p class="text-sm font-semibold text-silver-light light:text-navy" data-i18n="contact_horario_val">Lun – Vie<br>9:00 am – 6:00 pm</p>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/formulario.js') }}"></script>
+{% endblock %}

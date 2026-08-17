@@ -1,0 +1,345 @@
+{% extends "base.html" %}
+{% from 'components/page-header.html' import page_header %}
+{% block title %}Nosotros — NovaByte Technologies{% endblock %}
+
+{% block content %}
+
+<div class="ambient-blob ambient-blob-cyan" style="width: 450px; height: 450px; top: 500px; left: -150px;"></div>
+<div class="ambient-blob ambient-blob-primary" style="width: 400px; height: 400px; top: 1900px; right: -130px;"></div>
+<div class="ambient-blob ambient-blob-cyan" style="width: 380px; height: 380px; top: 3400px; left: -110px;"></div>
+
+{{ page_header('nosotros', 'QUIÉNES SOMOS', 'Nosotros', 'En NovaByte Technologies acompañamos a empresas peruanas en su camino hacia la transformación digital, con soluciones de software hechas a la medida de cada negocio.', tags=['Fundada en 2026', 'San Vicente, Cañete', 'Enfoque local'], cta_text='Conoce nuestra historia', cta_endpoint='nosotros') }}
+
+<!-- ===== Historia de origen ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 relative">
+    <div class="max-w-3xl mx-auto relative z-10 reveal-on-scroll">
+        <div class="relative pl-4">
+            <span class="origin-quote-mark">"</span>
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-6">POR QUÉ EXISTIMOS</span>
+            <p class="text-xl sm:text-2xl font-display font-semibold leading-relaxed mb-6">
+                Nació de ver a demasiadas empresas peruanas quedarse atrás no por falta de ganas, sino por falta de acceso a tecnología pensada realmente para su tamaño y su realidad.
+            </p>
+            <p class="text-sm text-silver light:text-navy/60 leading-relaxed mb-4">
+                NovaByte Technologies E.I.R.L. se fundó en San Vicente de Cañete en 2026 con una idea simple: la consultoría tecnológica de calidad no debería ser un privilegio reservado a las grandes corporaciones limeñas. Empresas medianas y pequeñas de todo el país merecen el mismo nivel de acompañamiento técnico, sin la burocracia ni los precios de una consultora internacional.
+            </p>
+            <p class="text-sm text-silver light:text-navy/60 leading-relaxed">
+                Somos una empresa joven, y lo decimos sin rodeos. No tenemos veinte años de trayectoria que mostrar — tenemos, en cambio, la energía de empezar bien: escuchando primero, prometiendo solo lo que podemos cumplir, y construyendo relaciones de largo plazo desde el primer proyecto.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Misión / Visión / Valores (tabs) ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 section-divider">
+    <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-12 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">NUESTROS PILARES</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold gradient-heading section-title-xl">Lo que nos guía</h2>
+        </div>
+
+        <div class="reveal-on-scroll">
+            <div class="flex justify-center gap-8 border-b border-silver/10 light:border-navy/10 mb-10">
+                <button class="mv-tab-btn is-active pb-4 text-sm font-semibold" data-tab="mision">Misión</button>
+                <button class="mv-tab-btn pb-4 text-sm font-semibold" data-tab="vision">Visión</button>
+                <button class="mv-tab-btn pb-4 text-sm font-semibold" data-tab="valores">Valores</button>
+            </div>
+
+            <div class="mv-tab-panel is-active text-center" data-panel="mision">
+                <div class="w-16 h-16 mx-auto rounded-2xl bg-primary/15 flex items-center justify-center mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+                </div>
+                <p class="text-lg leading-relaxed max-w-xl mx-auto">Brindar consultoría y desarrollo de software de calidad, ayudando a nuestros clientes a crecer a través de la tecnología, sin importar el tamaño de su empresa.</p>
+            </div>
+
+            <div class="mv-tab-panel text-center" data-panel="vision">
+                <div class="w-16 h-16 mx-auto rounded-2xl bg-primary/15 flex items-center justify-center mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </div>
+                <p class="text-lg leading-relaxed max-w-xl mx-auto">Ser referentes en soluciones tecnológicas para pequeñas y medianas empresas en el Perú, empezando por nuestra propia región.</p>
+            </div>
+
+            <div class="mv-tab-panel text-center" data-panel="valores">
+                <div class="w-16 h-16 mx-auto rounded-2xl bg-primary/15 flex items-center justify-center mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                <p class="text-lg leading-relaxed max-w-xl mx-auto">Compromiso, innovación, transparencia y cercanía con cada cliente que confía en nosotros — sin promesas que no podamos cumplir.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Qué nos hace diferentes ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 section-divider">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">DIFERENCIALES</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold gradient-heading section-title-xl">Qué nos hace diferentes</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="differentiator-item reveal-on-scroll text-center bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-6">
+                <div class="differentiator-icon-wrap w-12 h-12 mx-auto rounded-xl bg-primary/15 flex items-center justify-center mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <h3 class="font-semibold text-sm mb-2">Cercanía real</h3>
+                <p class="text-xs text-silver light:text-navy/60">No somos una call center en otro país. Estamos en tu misma zona horaria y hablamos como tú hablas.</p>
+            </div>
+            <div class="differentiator-item reveal-on-scroll text-center bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-6">
+                <div class="differentiator-icon-wrap w-12 h-12 mx-auto rounded-xl bg-primary/15 flex items-center justify-center mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <h3 class="font-semibold text-sm mb-2">Sin letra pequeña</h3>
+                <p class="text-xs text-silver light:text-navy/60">Explicamos costos, tiempos y alcance en lenguaje claro, antes de que firmes cualquier cosa.</p>
+            </div>
+            <div class="differentiator-item reveal-on-scroll text-center bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-6">
+                <div class="differentiator-icon-wrap w-12 h-12 mx-auto rounded-xl bg-primary/15 flex items-center justify-center mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                </div>
+                <h3 class="font-semibold text-sm mb-2">Empezamos rápido</h3>
+                <p class="text-xs text-silver light:text-navy/60">Sin comités interminables. En una semana ya tienes un plan concreto sobre la mesa.</p>
+            </div>
+            <div class="differentiator-item reveal-on-scroll text-center bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-6">
+                <div class="differentiator-icon-wrap w-12 h-12 mx-auto rounded-xl bg-primary/15 flex items-center justify-center mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h3 class="font-semibold text-sm mb-2">Un equipo, no un intermediario</h3>
+                <p class="text-xs text-silver light:text-navy/60">Hablas directo con quien va a resolver tu proyecto, no con un gestor de cuentas que solo traslada mensajes.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Principios de trabajo ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 section-divider">
+    <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-14 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">CÓMO PENSAMOS</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold section-title-xl">Nuestros principios de trabajo</h2>
+        </div>
+
+        <div class="reveal-on-scroll divide-y divide-silver/10 light:divide-navy/10 border-y border-silver/10 light:border-navy/10">
+            <div class="principle-row flex items-center gap-6 py-6">
+                <span class="principle-num text-3xl font-display font-bold text-silver/30 light:text-navy/20 w-12 shrink-0">01</span>
+                <div>
+                    <h3 class="font-semibold mb-1">Explicamos, no solo entregamos</h3>
+                    <p class="text-sm text-silver light:text-navy/60">Si no entiendes por qué recomendamos algo, no lo estamos haciendo bien. Traducimos lo técnico a decisiones de negocio.</p>
+                </div>
+            </div>
+            <div class="principle-row flex items-center gap-6 py-6">
+                <span class="principle-num text-3xl font-display font-bold text-silver/30 light:text-navy/20 w-12 shrink-0">02</span>
+                <div>
+                    <h3 class="font-semibold mb-1">Priorizamos lo que sí necesitas</h3>
+                    <p class="text-sm text-silver light:text-navy/60">No vendemos tecnología de moda si tu negocio no la necesita. Recomendamos con honestidad, aunque signifique un proyecto más pequeño.</p>
+                </div>
+            </div>
+            <div class="principle-row flex items-center gap-6 py-6">
+                <span class="principle-num text-3xl font-display font-bold text-silver/30 light:text-navy/20 w-12 shrink-0">03</span>
+                <div>
+                    <h3 class="font-semibold mb-1">Nos quedamos después de entregar</h3>
+                    <p class="text-sm text-silver light:text-navy/60">Una solución que nadie mantiene deja de servir en pocos meses. Por eso el soporte es parte central de cómo trabajamos.</p>
+                </div>
+            </div>
+            <div class="principle-row flex items-center gap-6 py-6">
+                <span class="principle-num text-3xl font-display font-bold text-silver/30 light:text-navy/20 w-12 shrink-0">04</span>
+                <div>
+                    <h3 class="font-semibold mb-1">Empezamos pequeño, escalamos con datos</h3>
+                    <p class="text-sm text-silver light:text-navy/60">Preferimos validar con un proyecto acotado antes de comprometerte a algo grande. Crecemos contigo, con evidencia real.</p>
+                </div>
+            </div>
+            <div class="principle-row flex items-center gap-6 py-6">
+                <span class="principle-num text-3xl font-display font-bold text-silver/30 light:text-navy/20 w-12 shrink-0">05</span>
+                <div>
+                    <h3 class="font-semibold mb-1">El código también es un producto</h3>
+                    <p class="text-sm text-silver light:text-navy/60">Documentamos y ordenamos lo que construimos, porque un sistema desordenado hoy es un problema caro mañana — tuyo o de quien lo mantenga después.</p>
+                </div>
+            </div>
+            <div class="principle-row flex items-center gap-6 py-6">
+                <span class="principle-num text-3xl font-display font-bold text-silver/30 light:text-navy/20 w-12 shrink-0">06</span>
+                <div>
+                    <h3 class="font-semibold mb-1">Decir "esto no lo necesitas" también es un servicio</h3>
+                    <p class="text-sm text-silver light:text-navy/60">A veces el mejor consejo es no vender nada. Preferimos una relación de confianza a largo plazo que una venta puntual.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Roadmap de la empresa ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 section-divider">
+    <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-16 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">HACIA DÓNDE VAMOS</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold gradient-heading section-title-xl">Nuestro camino</h2>
+            <p class="text-silver light:text-navy/60 text-sm mt-3">Somos una empresa joven — preferimos mostrarte hacia dónde vamos, con transparencia.</p>
+        </div>
+
+        <div class="reveal-on-scroll space-y-2">
+            <div class="roadmap-milestone flex items-start gap-5 py-4">
+                <div class="flex flex-col items-center shrink-0 pt-1">
+                    <span class="roadmap-milestone-dot w-3 h-3 rounded-full bg-cyan light:bg-primary"></span>
+                    <span class="w-px h-16 bg-silver/15 light:bg-navy/10 mt-2"></span>
+                </div>
+                <div class="pb-4">
+                    <div class="flex items-center gap-3 mb-1">
+                        <span class="font-semibold text-sm">Mayo 2026</span>
+                        <span class="roadmap-status-badge bg-cyan/15 text-cyan light:bg-primary/15 light:text-primary">Completado</span>
+                    </div>
+                    <h3 class="font-semibold mb-1">Fundación de NovaByte Technologies</h3>
+                    <p class="text-sm text-silver light:text-navy/60">Iniciamos operaciones en San Vicente de Cañete, con los 3 servicios core y las 6 soluciones que ves en este sitio.</p>
+                </div>
+            </div>
+
+            <div class="roadmap-milestone flex items-start gap-5 py-4">
+                <div class="flex flex-col items-center shrink-0 pt-1">
+                    <span class="roadmap-milestone-dot w-3 h-3 rounded-full bg-cyan light:bg-primary"></span>
+                    <span class="w-px h-16 bg-silver/15 light:bg-navy/10 mt-2"></span>
+                </div>
+                <div class="pb-4">
+                    <div class="flex items-center gap-3 mb-1">
+                        <span class="font-semibold text-sm">Julio 2026</span>
+                        <span class="roadmap-status-badge bg-cyan/15 text-cyan light:bg-primary/15 light:text-primary">Completado</span>
+                    </div>
+                    <h3 class="font-semibold mb-1">Soporte técnico 24/7</h3>
+                    <p class="text-sm text-silver light:text-navy/60">Ampliamos nuestra capacidad de atención para acompañar a los primeros clientes en cualquier momento del día.</p>
+                </div>
+            </div>
+
+            <div class="roadmap-milestone flex items-start gap-5 py-4">
+                <div class="flex flex-col items-center shrink-0 pt-1">
+                    <span class="roadmap-milestone-dot w-3 h-3 rounded-full bg-silver/30 light:bg-navy/20"></span>
+                    <span class="w-px h-16 bg-silver/15 light:bg-navy/10 mt-2"></span>
+                </div>
+                <div class="pb-4">
+                    <div class="flex items-center gap-3 mb-1">
+                        <span class="font-semibold text-sm">Próximamente</span>
+                        <span class="roadmap-status-badge bg-silver/15 text-silver light:bg-navy/10 light:text-navy/60">En camino</span>
+                    </div>
+                    <h3 class="font-semibold mb-1">Primeros casos de éxito documentados</h3>
+                    <p class="text-sm text-silver light:text-navy/60">A medida que completemos proyectos, iremos publicando casos reales con resultados medibles en esta misma página.</p>
+                </div>
+            </div>
+
+            <div class="roadmap-milestone flex items-start gap-5 py-4">
+                <div class="flex flex-col items-center shrink-0 pt-1">
+                    <span class="roadmap-milestone-dot w-3 h-3 rounded-full bg-silver/30 light:bg-navy/20"></span>
+                </div>
+                <div>
+                    <div class="flex items-center gap-3 mb-1">
+                        <span class="font-semibold text-sm">Meta a mediano plazo</span>
+                        <span class="roadmap-status-badge bg-silver/15 text-silver light:bg-navy/10 light:text-navy/60">Objetivo</span>
+                    </div>
+                    <h3 class="font-semibold mb-1">Crecer con el equipo, no antes que él</h3>
+                    <p class="text-sm text-silver light:text-navy/60">Iremos sumando talento a medida que la demanda lo justifique, priorizando siempre la calidad de atención sobre el volumen de clientes.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Compromiso local ===== -->
+<section class="grid-bg bg-white/[0.02] light:bg-silver-light/20 px-8 py-20 section-divider">
+    <div class="max-w-3xl mx-auto text-center reveal-on-scroll">
+        <div class="relative w-16 h-16 mx-auto mb-6">
+            <span class="location-pulse-ring absolute inset-0 rounded-full bg-cyan/40 light:bg-primary/40"></span>
+            <div class="location-pin relative w-16 h-16 rounded-2xl bg-primary/15 border border-cyan/30 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+        </div>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold mb-4 text-silver-light light:text-navy">Con raíces en Cañete, mirando a todo el Perú</h2>
+        <p class="text-silver light:text-navy/60 text-sm leading-relaxed max-w-lg mx-auto">
+            Aunque trabajamos con empresas de todo el país de forma remota, nuestro origen está en San Vicente de Cañete. Conocemos de cerca los retos de las empresas de provincia frente a la tecnología, porque somos parte de esa misma realidad.
+        </p>
+    </div>
+</section>
+
+<!-- ===== Estadísticas ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-16 section-divider">
+    <div class="max-w-4xl mx-auto flex flex-wrap justify-around gap-y-8">
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="2026">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">Año de fundación</p>
+        </div>
+        <div class="metric-divider-v hidden sm:block"></div>
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="3">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">Servicios especializados</p>
+        </div>
+        <div class="metric-divider-v hidden sm:block"></div>
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="6">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">Soluciones a medida</p>
+        </div>
+        <div class="metric-divider-v hidden sm:block"></div>
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="100">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">% enfoque en empresas peruanas</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FAQ sobre la empresa ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 section-divider">
+    <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-14 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">SOBRE NOSOTROS</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold gradient-heading section-title-xl">Preguntas frecuentes</h2>
+        </div>
+
+        <div class="reveal-on-scroll">
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿NovaByte es una empresa formalmente constituida?</h3>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer"><p class="text-sm text-silver light:text-navy/60 pt-0">Sí, operamos como NovaByte Technologies E.I.R.L., una empresa individual de responsabilidad limitada registrada en el Perú.</p></div>
+            </div>
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Por qué confiar en una empresa tan nueva?</h3>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer"><p class="text-sm text-silver light:text-navy/60 pt-0">Entendemos la duda. Por eso ofrecemos garantía de corrección post-entrega y preferimos empezar con proyectos acotados antes de comprometerte a algo grande — así puedes evaluarnos con bajo riesgo.</p></div>
+            </div>
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Dónde están ubicados exactamente?</h3>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer"><p class="text-sm text-silver light:text-navy/60 pt-0">Nuestra base está en San Vicente de Cañete, Lima. Trabajamos de forma remota con clientes de cualquier parte del país.</p></div>
+            </div>
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Puedo visitarlos presencialmente?</h3>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer"><p class="text-sm text-silver light:text-navy/60 pt-0">Sí, si estás en la zona de Cañete con gusto coordinamos una reunión presencial. Para el resto del país, trabajamos por videollamada sin ningún problema.</p></div>
+            </div>
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Cómo puedo conocer más sobre su forma de trabajar?</h3>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer"><p class="text-sm text-silver light:text-navy/60 pt-0">Visita nuestra página de Servicios, donde detallamos la metodología completa que seguimos en cada proyecto, paso a paso.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CTA final ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-24 section-divider">
+    <div class="max-w-2xl mx-auto text-center reveal-on-scroll">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold mb-4">¿Conversamos sobre tu empresa?</h2>
+        <p class="text-silver light:text-navy/60 text-sm mb-8">Nos encantaría conocer tu situación y ver si podemos ayudarte a crecer con tecnología.</p>
+        <a href="{{ url_for('contacto') }}" class="cta-glow-btn inline-block bg-primary text-silver-light light:text-white px-8 py-3 rounded-lg font-semibold hover:bg-cyan transition btn-lift">
+            Hablemos de tu proyecto
+        </a>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/scroll-reveal.js') }}"></script>
+<script src="{{ url_for('static', filename='js/counter-animation.js') }}"></script>
+<script src="{{ url_for('static', filename='js/nosotros-tabs.js') }}"></script>
+<script src="{{ url_for('static', filename='js/faq-accordion.js') }}"></script>
+{% endblock %}

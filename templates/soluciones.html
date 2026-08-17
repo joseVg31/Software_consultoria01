@@ -1,0 +1,325 @@
+{% extends "base.html" %}
+{% from 'components/page-header.html' import page_header %}
+{% block title %}Soluciones — NovaByte Technologies{% endblock %}
+
+{% block content %}
+
+<div class="ambient-blob ambient-blob-cyan" style="width: 500px; height: 500px; top: 400px; left: -150px;"></div>
+<div class="ambient-blob ambient-blob-primary" style="width: 450px; height: 450px; top: 1600px; right: -150px;"></div>
+<div class="ambient-blob ambient-blob-cyan" style="width: 400px; height: 400px; top: 3000px; left: -100px;"></div>
+
+{{ page_header('soluciones', 'LO QUE OFRECEMOS', 'Nuestras Soluciones', 'Paquetes tecnológicos pensados para distintas necesidades de tu empresa.', tags=['Automatización', 'Análisis de Datos', 'Seguridad'], cta_text='Armar mi paquete', cta_endpoint='contacto') }}
+
+<!-- ===== Configurador de paquete (interactivo) ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 relative">
+    <div class="max-w-6xl mx-auto relative z-10">
+        <div class="text-center mb-14 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">ARMA TU PAQUETE</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold section-title-xl">Elige lo que tu empresa necesita</h2>
+            <p class="text-silver light:text-navy/60 text-sm mt-3">Selecciona una o varias soluciones y te armamos un resumen al instante.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="md:col-span-2 grid sm:grid-cols-2 gap-4 reveal-on-scroll">
+                <div class="config-option is-checked bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-xl p-5 flex items-start gap-3" data-key="automatizacion">
+                    <div class="config-checkbox mt-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                    <div>
+                        <h3 class="font-semibold text-sm mb-1">Automatización de Procesos</h3>
+                        <p class="text-xs text-silver light:text-navy/60">Elimina tareas manuales repetitivas.</p>
+                    </div>
+                </div>
+
+                <div class="config-option bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-xl p-5 flex items-start gap-3" data-key="transformacion">
+                    <div class="config-checkbox mt-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                    <div>
+                        <h3 class="font-semibold text-sm mb-1">Transformación Digital</h3>
+                        <p class="text-xs text-silver light:text-navy/60">Migra procesos tradicionales al mundo digital.</p>
+                    </div>
+                </div>
+
+                <div class="config-option bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-xl p-5 flex items-start gap-3" data-key="seguridad">
+                    <div class="config-checkbox mt-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                    <div>
+                        <h3 class="font-semibold text-sm mb-1">Seguridad Informática</h3>
+                        <p class="text-xs text-silver light:text-navy/60">Protege la información crítica del negocio.</p>
+                    </div>
+                </div>
+
+                <div class="config-option bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-xl p-5 flex items-start gap-3" data-key="integraciones">
+                    <div class="config-checkbox mt-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                    <div>
+                        <h3 class="font-semibold text-sm mb-1">Integraciones a Medida</h3>
+                        <p class="text-xs text-silver light:text-navy/60">Conecta tus sistemas actuales entre sí.</p>
+                    </div>
+                </div>
+
+                <div class="config-option bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-xl p-5 flex items-start gap-3" data-key="datos">
+                    <div class="config-checkbox mt-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                    <div>
+                        <h3 class="font-semibold text-sm mb-1">Análisis de Datos</h3>
+                        <p class="text-xs text-silver light:text-navy/60">Convierte datos en decisiones claras.</p>
+                    </div>
+                </div>
+
+                <div class="config-option bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-xl p-5 flex items-start gap-3" data-key="soporte">
+                    <div class="config-checkbox mt-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                    <div>
+                        <h3 class="font-semibold text-sm mb-1">Soporte Continuo</h3>
+                        <p class="text-xs text-silver light:text-navy/60">Mantenimiento permanente sin interrupciones.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="config-summary-panel reveal-on-scroll bg-primary/10 border border-cyan/30 rounded-2xl p-6 h-fit">
+                <p class="text-xs tracking-widest text-cyan light:text-primary font-semibold uppercase mb-1">Tu resumen</p>
+                <p class="text-3xl font-bold font-display mb-4"><span id="config-counter" class="config-counter">1</span> <span class="text-sm font-normal text-silver light:text-navy/60">solución(es) seleccionada(s)</span></p>
+
+                <p id="config-summary-empty" class="text-sm text-silver light:text-navy/60 mb-4" style="display:none;">Selecciona al menos una solución para ver tu resumen aquí.</p>
+                <ul id="config-summary-list" class="space-y-2 mb-6"></ul>
+
+                <a id="config-cta" href="{{ url_for('contacto') }}" class="block text-center bg-primary hover:bg-cyan text-white rounded-lg py-2.5 font-semibold text-sm transition">
+                    Solicitar este paquete
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Calculadora de impacto ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 section-divider relative">
+    <div class="max-w-3xl mx-auto text-center relative z-10">
+        <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5 reveal-on-scroll">CALCULADORA</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold mb-4 section-title-xl reveal-on-scroll">¿Cuánto tiempo podrías recuperar?</h2>
+        <p class="text-silver light:text-navy/60 text-sm mb-12 reveal-on-scroll">Mueve el control según las horas semanales que tu equipo pierde en tareas manuales.</p>
+
+        <div class="reveal-on-scroll bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-8 sm:p-10">
+            <p class="text-sm mb-3">Horas semanales en tareas manuales: <span id="impact-hours-label" class="font-bold text-cyan light:text-primary">10</span> hrs</p>
+            <input id="impact-slider" type="range" min="2" max="40" value="10" class="impact-slider mb-10">
+
+            <div class="grid sm:grid-cols-2 gap-6">
+                <div>
+                    <p class="impact-result-number text-4xl font-bold font-display text-cyan light:text-primary"><span id="impact-saved-hours">26</span></p>
+                    <p class="text-xs text-silver light:text-navy/60 mt-1">Horas recuperadas al mes (estimado)</p>
+                </div>
+                <div>
+                    <p class="impact-result-number text-4xl font-bold font-display text-cyan light:text-primary"><span id="impact-saved-days">3</span></p>
+                    <p class="text-xs text-silver light:text-navy/60 mt-1">Equivalente en días laborales</p>
+                </div>
+            </div>
+            <p class="text-[11px] text-silver/60 light:text-navy/40 mt-8">*Estimación referencial basada en una reducción promedio del 60% en tareas automatizadas. No constituye una garantía contractual.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Acordeón detallado por solución ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 section-divider">
+    <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-14 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">EN DETALLE</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold gradient-heading section-title-xl">Cada solución, a fondo</h2>
+        </div>
+
+        <div class="reveal-on-scroll">
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <div class="flex items-center gap-3">
+                        <div class="solution-accordion-icon w-9 h-9 rounded-lg bg-primary/15 flex items-center justify-center shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+                        </div>
+                        <h3 class="font-semibold">Automatización de Procesos</h3>
+                    </div>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer">
+                    <p class="text-sm text-silver light:text-navy/60 pt-0 mb-3">Identificamos los procesos manuales que más tiempo consumen (reportes, cargas de datos, seguimientos) y construimos flujos automáticos que los reemplazan, conectando las herramientas que ya usas.</p>
+                    <ul class="space-y-1.5 text-sm">
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Menos errores por trabajo manual repetitivo</li>
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Tu equipo enfocado en tareas de mayor valor</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <div class="flex items-center gap-3">
+                        <div class="solution-accordion-icon w-9 h-9 rounded-lg bg-primary/15 flex items-center justify-center shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                        </div>
+                        <h3 class="font-semibold">Transformación Digital</h3>
+                    </div>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer">
+                    <p class="text-sm text-silver light:text-navy/60 pt-0 mb-3">Acompañamos la migración de procesos que hoy viven en papel, Excel o WhatsApp hacia plataformas digitales, sin interrumpir tu operación diaria durante el cambio.</p>
+                    <ul class="space-y-1.5 text-sm">
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Migración gradual, por etapas</li>
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Capacitación incluida para tu equipo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <div class="flex items-center gap-3">
+                        <div class="solution-accordion-icon w-9 h-9 rounded-lg bg-primary/15 flex items-center justify-center shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3 class="font-semibold">Seguridad Informática</h3>
+                    </div>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer">
+                    <p class="text-sm text-silver light:text-navy/60 pt-0 mb-3">Implementamos copias de seguridad automatizadas, control de accesos por rol, y buenas prácticas básicas para reducir el riesgo de pérdida o filtración de información sensible.</p>
+                    <ul class="space-y-1.5 text-sm">
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Copias de seguridad automáticas y verificadas</li>
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Control de accesos y roles definidos</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <div class="flex items-center gap-3">
+                        <div class="solution-accordion-icon w-9 h-9 rounded-lg bg-primary/15 flex items-center justify-center shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                        </div>
+                        <h3 class="font-semibold">Integraciones a Medida</h3>
+                    </div>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer">
+                    <p class="text-sm text-silver light:text-navy/60 pt-0 mb-3">Conectamos tus sistemas actuales (ERP, CRM, plataformas de pago, correo) mediante APIs, para que la información fluya entre ellos automáticamente en vez de copiarse a mano.</p>
+                    <ul class="space-y-1.5 text-sm">
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Tus sistemas actuales hablando entre sí</li>
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Sin reemplazar lo que ya funciona bien</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <div class="flex items-center gap-3">
+                        <div class="solution-accordion-icon w-9 h-9 rounded-lg bg-primary/15 flex items-center justify-center shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                        </div>
+                        <h3 class="font-semibold">Análisis de Datos</h3>
+                    </div>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer">
+                    <p class="text-sm text-silver light:text-navy/60 pt-0 mb-3">Convertimos los datos dispersos de tu negocio (ventas, inventario, clientes) en dashboards visuales y claros, para que decidas con información real en vez de intuición.</p>
+                    <ul class="space-y-1.5 text-sm">
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Dashboards claros, sin tecnicismos</li>
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Decisiones basadas en datos, no intuición</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <div class="flex items-center gap-3">
+                        <div class="solution-accordion-icon w-9 h-9 rounded-lg bg-primary/15 flex items-center justify-center shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M12 1v6m0 6v6m11-7h-6m-6 0H1"/></svg>
+                        </div>
+                        <h3 class="font-semibold">Soporte Continuo</h3>
+                    </div>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer">
+                    <p class="text-sm text-silver light:text-navy/60 pt-0 mb-3">Mantenimiento y monitoreo permanente después de la entrega, para que tu solución siga funcionando sin sorpresas — con un solo punto de contacto para cualquier tema.</p>
+                    <ul class="space-y-1.5 text-sm">
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Monitoreo proactivo, no reactivo</li>
+                        <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Un solo punto de contacto para todo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Estadísticas ===== -->
+<section class="grid-bg bg-white/[0.02] light:bg-silver-light/20 px-8 py-16 section-divider">
+    <div class="max-w-5xl mx-auto flex flex-wrap justify-around gap-y-8">
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="6">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">Soluciones especializadas</p>
+        </div>
+        <div class="metric-divider-v hidden sm:block"></div>
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="60">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">% reducción estimada en tareas manuales</p>
+        </div>
+        <div class="metric-divider-v hidden sm:block"></div>
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="100">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">% adaptables a tu negocio</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 section-divider">
+    <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-14 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">DUDAS FRECUENTES</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold gradient-heading section-title-xl">Preguntas Frecuentes</h2>
+        </div>
+
+        <div class="reveal-on-scroll">
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Necesito contratar todas las soluciones a la vez?</h3>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer"><p class="text-sm text-silver light:text-navy/60 pt-0">No, puedes empezar con una sola solución y agregar más adelante según lo necesites.</p></div>
+            </div>
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Cómo saben cuál solución me conviene?</h3>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer"><p class="text-sm text-silver light:text-navy/60 pt-0">Con una primera conversación gratuita donde identificamos tu situación actual y qué combinación tiene más sentido.</p></div>
+            </div>
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Estas soluciones requieren nuevo hardware?</h3>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer"><p class="text-sm text-silver light:text-navy/60 pt-0">La mayoría no. Trabajamos sobre lo que ya tienes cuando es posible, priorizando soluciones en la nube.</p></div>
+            </div>
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿El resumen del configurador es una cotización?</h3>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer"><p class="text-sm text-silver light:text-navy/60 pt-0">No, es un punto de partida para la conversación. La cotización real depende del alcance específico que definamos juntos.</p></div>
+            </div>
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Puedo combinar soluciones con servicios de consultoría?</h3>
+                    <span class="faq-icon-circle"><svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+                </div>
+                <div class="faq-answer"><p class="text-sm text-silver light:text-navy/60 pt-0">Sí, de hecho muchas soluciones parten de una consultoría previa para definir bien el alcance.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CTA final ===== -->
+<section class="grid-bg bg-white/[0.02] light:bg-silver-light/20 px-8 py-24 section-divider">
+    <div class="max-w-2xl mx-auto text-center reveal-on-scroll">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold mb-4 text-silver-light light:text-navy">Conversemos sobre tu proyecto</h2>
+        <p class="text-silver light:text-navy/60 text-sm mb-8">Te ayudamos a identificar qué solución tiene más sentido para tu empresa, sin compromiso.</p>
+        <a href="{{ url_for('contacto') }}" class="cta-glow-btn inline-block bg-primary text-silver-light light:text-white px-8 py-3 rounded-lg font-semibold hover:bg-cyan transition btn-lift">
+            Conversemos sobre tu proyecto
+        </a>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/scroll-reveal.js') }}"></script>
+<script src="{{ url_for('static', filename='js/faq-accordion.js') }}"></script>
+<script src="{{ url_for('static', filename='js/counter-animation.js') }}"></script>
+<script src="{{ url_for('static', filename='js/solutions-configurator.js') }}"></script>
+{% endblock %}

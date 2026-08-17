@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+{% from 'components/page-header.html' import page_header %}
+{% block title %}Noticias — NovaByte Technologies{% endblock %}
+
+{% block content %}
+
+<div class="ambient-blob ambient-blob-cyan" style="width: 450px; height: 450px; top: 500px; right: -150px;"></div>
+<div class="ambient-blob ambient-blob-primary" style="width: 400px; height: 400px; top: 1800px; left: -120px;"></div>
+
+{{ page_header('noticias', 'ACTUALIDAD', 'Noticias', 'Novedades, lanzamientos y actualizaciones de NovaByte Technologies.', tags=['Lanzamientos', 'Alianzas', 'Novedades de empresa']) }}
+<!-- ===== Noticia destacada ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 pb-20 relative">
+    <div class="max-w-6xl mx-auto relative z-10">
+        <div class="featured-news-card reveal-on-scroll grid md:grid-cols-2 rounded-3xl overflow-hidden border border-silver/10 light:border-navy/10">
+            <div class="relative aspect-[16/10] md:aspect-auto overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80" alt="Soporte técnico 24/7" class="featured-news-img w-full h-full object-cover">
+                <div class="absolute top-5 left-5 flex items-center gap-2 bg-navy/90 backdrop-blur-sm border border-cyan/30 rounded-full px-3 py-1.5">
+                    <span class="featured-news-pulse w-1.5 h-1.5 rounded-full bg-cyan"></span>
+                    <span class="text-[10px] font-semibold tracking-widest text-cyan uppercase">Última noticia</span>
+                </div>
+            </div>
+            <div class="bg-white/[0.03] light:bg-silver-light/30 p-8 md:p-10 flex flex-col justify-center">
+                <span class="text-xs text-cyan light:text-primary font-semibold tracking-wide uppercase mb-3">Julio 2026 · Servicios</span>
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Lanzamos soporte técnico 24/7</h2>
+                <p class="text-sm text-silver light:text-navy/60 mb-6 leading-relaxed">Ahora nuestros clientes cuentan con atención técnica permanente para resolver incidencias en cualquier momento del día, sin importar la hora ni el día de la semana.</p>
+                <a href="{{ url_for('contacto') }}" class="inline-flex items-center gap-1.5 text-sm font-semibold text-cyan light:text-primary hover:text-primary light:hover:text-cyan transition w-fit">
+                    Conocer más
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Grid con filtro por categoría ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 section-divider relative">
+    <div class="max-w-6xl mx-auto relative z-10">
+        <div class="text-center mb-8 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">TODAS LAS NOTICIAS</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold section-title-xl">Explora por categoría</h2>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-3 mb-12 reveal-on-scroll">
+            <span class="news-filter-tag filter-tag is-active bg-white/5 light:bg-silver-light/40 border border-silver/20 light:border-navy/10 rounded-full px-5 py-2 text-sm font-medium" data-filter="all">Todas</span>
+            <span class="news-filter-tag filter-tag bg-white/5 light:bg-silver-light/40 border border-silver/20 light:border-navy/10 rounded-full px-5 py-2 text-sm font-medium" data-filter="servicios">Servicios</span>
+            <span class="news-filter-tag filter-tag bg-white/5 light:bg-silver-light/40 border border-silver/20 light:border-navy/10 rounded-full px-5 py-2 text-sm font-medium" data-filter="alianzas">Alianzas</span>
+            <span class="news-filter-tag filter-tag bg-white/5 light:bg-silver-light/40 border border-silver/20 light:border-navy/10 rounded-full px-5 py-2 text-sm font-medium" data-filter="empresa">Empresa</span>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+            <article class="news-grid-card reveal-on-scroll bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl overflow-hidden" data-category="alianzas">
+                <div class="aspect-[16/9] overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=80" alt="Alianza tecnológica" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center gap-2 mb-3">
+                        <span class="news-category-dot w-2 h-2 rounded-full bg-cyan light:bg-primary"></span>
+                        <span class="text-xs text-cyan light:text-primary font-semibold tracking-wide uppercase">Junio 2026 · Alianzas</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">Nueva alianza tecnológica</h3>
+                    <p class="text-sm text-silver light:text-navy/60">Sumamos nuevas integraciones en la nube para acelerar los proyectos de nuestros clientes empresariales.</p>
+                </div>
+            </article>
+
+            <article class="news-grid-card reveal-on-scroll bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl overflow-hidden" data-category="empresa">
+                <div class="aspect-[16/9] overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=80" alt="NovaByte se funda" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center gap-2 mb-3">
+                        <span class="news-category-dot w-2 h-2 rounded-full bg-cyan light:bg-primary"></span>
+                        <span class="text-xs text-cyan light:text-primary font-semibold tracking-wide uppercase">Mayo 2026 · Empresa</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">NovaByte Technologies se funda</h3>
+                    <p class="text-sm text-silver light:text-navy/60">Iniciamos operaciones con el objetivo de acercar consultoría y desarrollo de software de calidad a empresas peruanas.</p>
+                </div>
+            </article>
+        </div>
+
+        <p class="news-grid-empty text-center text-sm text-silver light:text-navy/50 mt-10" style="display:none;">No hay noticias en esta categoría todavía.</p>
+    </div>
+</section>
+
+<!-- ===== Newsletter ===== -->
+<section class="grid-bg bg-white/[0.02] light:bg-silver-light/20 px-8 py-20 section-divider">
+    <div class="max-w-2xl mx-auto text-center reveal-on-scroll">
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-primary/15 border border-cyan/30 flex items-center justify-center mb-6">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </div>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold mb-3 text-silver-light light:text-navy">No te pierdas ninguna novedad</h2>
+        <p class="text-silver light:text-navy/60 text-sm mb-8">Recibe avisos cuando publiquemos noticias, lanzamientos o contenido nuevo.</p>
+
+        <form id="newsletter-form" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+            <div class="newsletter-input-wrap flex-1 bg-white/5 light:bg-white border border-silver/20 light:border-navy/20 rounded-full">
+                <input type="email" required placeholder="tu@correo.com" class="w-full bg-transparent px-5 py-3 text-sm text-silver-light light:text-navy placeholder-silver light:placeholder-navy/40 focus:outline-none">
+            </div>
+            <button type="submit" class="bg-primary hover:bg-cyan text-white rounded-full px-6 py-3 font-semibold text-sm transition btn-lift shrink-0">
+                Suscribirme
+            </button>
+        </form>
+        <div id="newsletter-success" class="newsletter-success bg-cyan/10 border border-cyan/40 text-cyan rounded-lg px-5 py-3 text-sm max-w-md mx-auto">
+            ¡Listo! Te avisaremos de las próximas novedades.
+        </div>
+    </div>
+</section>
+
+<!-- ===== Estadísticas ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-16 section-divider">
+    <div class="max-w-4xl mx-auto flex flex-wrap justify-around gap-y-8">
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="2026">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">Año de fundación</p>
+        </div>
+        <div class="metric-divider-v hidden sm:block"></div>
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="3">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">Anuncios publicados</p>
+        </div>
+        <div class="metric-divider-v hidden sm:block"></div>
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="24">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">Horas de soporte disponibles</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CTA final ===== -->
+<section class="grid-bg bg-white/[0.02] light:bg-silver-light/20 px-8 py-24 section-divider">
+    <div class="max-w-2xl mx-auto text-center reveal-on-scroll">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold mb-4 text-silver-light light:text-navy">¿Tienes un proyecto en mente?</h2>
+        <p class="text-silver light:text-navy/60 text-sm mb-8">No esperes a la próxima noticia — conversemos sobre lo que tu empresa necesita hoy.</p>
+        <a href="{{ url_for('contacto') }}" class="cta-glow-btn inline-block bg-primary text-silver-light light:text-white px-8 py-3 rounded-lg font-semibold hover:bg-cyan transition btn-lift">
+            Hablemos de tu proyecto
+        </a>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/scroll-reveal.js') }}"></script>
+<script src="{{ url_for('static', filename='js/counter-animation.js') }}"></script>
+<script src="{{ url_for('static', filename='js/news-filter.js') }}"></script>
+{% endblock %}

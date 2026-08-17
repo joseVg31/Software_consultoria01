@@ -1,0 +1,629 @@
+{% extends "base.html" %}
+{% from 'components/page-header.html' import page_header %}
+{% block title %}Servicios — NovaByte Technologies{% endblock %}
+
+{% block content %}
+{{ page_header('servicios', 'LO QUE HACEMOS', 'Nuestros Servicios', 'Soluciones tecnológicas pensadas para acompañar el crecimiento de tu empresa.', tags=['Consultoría TI', 'Desarrollo de Software', 'Infraestructura Cloud'], cta_text='Solicitar consultoría', cta_endpoint='contacto') }}
+
+<!-- ===== Servicios detallados ===== -->
+<section id="servicios" class="relative bg-navy light:bg-white text-silver-light light:text-navy px-8 pb-20 overflow-hidden">
+    <div id="wave-field-holder" class="absolute inset-0 pointer-events-none opacity-40 light:opacity-60">
+        <canvas id="wave-field-canvas" class="block w-full h-full"></canvas>
+    </div>
+    <div class="absolute inset-0 pointer-events-none bg-gradient-to-b from-navy light:from-white via-transparent to-navy light:to-white"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="service-detail-card bg-navy/90 light:bg-white/90 backdrop-blur-sm border border-silver/20 light:border-navy/10 rounded-2xl p-7 reveal-on-scroll">
+                <div class="w-12 h-12 rounded-lg bg-primary/20 light:bg-primary/10 flex items-center justify-center mb-5">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <h3 class="text-xl font-semibold text-cyan light:text-primary mb-3">Consultoría TI</h3>
+                <p class="text-silver light:text-navy/60 text-sm mb-5">Analizamos tus procesos y te recomendamos la mejor solución tecnológica para tu negocio, sin sesgos ni ventas forzadas.</p>
+                <ul class="space-y-2 mb-6">
+                    <li class="service-detail-check flex items-start gap-2 text-sm text-silver-light/90 light:text-navy/80">
+                        <svg class="shrink-0 mt-0.5 text-cyan light:text-primary" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Diagnóstico integral de infraestructura y procesos
+                    </li>
+                    <li class="service-detail-check flex items-start gap-2 text-sm text-silver-light/90 light:text-navy/80">
+                        <svg class="shrink-0 mt-0.5 text-cyan light:text-primary" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Plan tecnológico alineado a tu presupuesto
+                    </li>
+                    <li class="service-detail-check flex items-start gap-2 text-sm text-silver-light/90 light:text-navy/80">
+                        <svg class="shrink-0 mt-0.5 text-cyan light:text-primary" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Acompañamiento en la toma de decisiones
+                    </li>
+                </ul>
+                <a href="{{ url_for('contacto') }}" class="text-sm font-semibold text-cyan light:text-primary hover:text-primary light:hover:text-cyan transition">Solicitar información →</a>
+            </div>
+
+            <div class="service-detail-card bg-navy/90 light:bg-white/90 backdrop-blur-sm border border-silver/20 light:border-navy/10 rounded-2xl p-7 reveal-on-scroll">
+                <div class="w-12 h-12 rounded-lg bg-primary/20 light:bg-primary/10 flex items-center justify-center mb-5">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </div>
+                <h3 class="text-xl font-semibold text-cyan light:text-primary mb-3">Desarrollo de Software</h3>
+                <p class="text-silver light:text-navy/60 text-sm mb-5">Creamos aplicaciones web y de escritorio a la medida, con tecnologías modernas y escalables desde el primer día.</p>
+                <ul class="space-y-2 mb-6">
+                    <li class="service-detail-check flex items-start gap-2 text-sm text-silver-light/90 light:text-navy/80">
+                        <svg class="shrink-0 mt-0.5 text-cyan light:text-primary" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Sistemas web, apps de escritorio y APIs
+                    </li>
+                    <li class="service-detail-check flex items-start gap-2 text-sm text-silver-light/90 light:text-navy/80">
+                        <svg class="shrink-0 mt-0.5 text-cyan light:text-primary" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Diseño de interfaz enfocado en el usuario final
+                    </li>
+                    <li class="service-detail-check flex items-start gap-2 text-sm text-silver-light/90 light:text-navy/80">
+                        <svg class="shrink-0 mt-0.5 text-cyan light:text-primary" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Código documentado y mantenible
+                    </li>
+                </ul>
+                <a href="{{ url_for('contacto') }}" class="text-sm font-semibold text-cyan light:text-primary hover:text-primary light:hover:text-cyan transition">Solicitar información →</a>
+            </div>
+
+            <div class="service-detail-card bg-navy/90 light:bg-white/90 backdrop-blur-sm border border-silver/20 light:border-navy/10 rounded-2xl p-7 reveal-on-scroll">
+                <div class="w-12 h-12 rounded-lg bg-primary/20 light:bg-primary/10 flex items-center justify-center mb-5">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                </div>
+                <h3 class="text-xl font-semibold text-cyan light:text-primary mb-3">Infraestructura Cloud</h3>
+                <p class="text-silver light:text-navy/60 text-sm mb-5">Migramos y gestionamos tu infraestructura en la nube, optimizando costos y rendimiento sin sorpresas.</p>
+                <ul class="space-y-2 mb-6">
+                    <li class="service-detail-check flex items-start gap-2 text-sm text-silver-light/90 light:text-navy/80">
+                        <svg class="shrink-0 mt-0.5 text-cyan light:text-primary" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Migración sin interrupciones del servicio
+                    </li>
+                    <li class="service-detail-check flex items-start gap-2 text-sm text-silver-light/90 light:text-navy/80">
+                        <svg class="shrink-0 mt-0.5 text-cyan light:text-primary" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Monitoreo y optimización continua de costos
+                    </li>
+                    <li class="service-detail-check flex items-start gap-2 text-sm text-silver-light/90 light:text-navy/80">
+                        <svg class="shrink-0 mt-0.5 text-cyan light:text-primary" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Copias de seguridad y planes de contingencia
+                    </li>
+                </ul>
+                <a href="{{ url_for('contacto') }}" class="text-sm font-semibold text-cyan light:text-primary hover:text-primary light:hover:text-cyan transition">Solicitar información →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Metodología / Proceso ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-24 section-divider">
+    <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-20 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">CÓMO TRABAJAMOS</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold gradient-heading">Nuestra Metodología</h2>
+        </div>
+
+        <div class="timeline-wrap reveal-on-scroll relative">
+            <div class="timeline-center-line hidden md:block">
+                <div class="timeline-center-line-fill"></div>
+            </div>
+
+            <div class="space-y-10 md:space-y-0">
+
+                <div class="timeline-node reveal-on-scroll md:grid md:grid-cols-2 md:gap-12 md:items-center">
+                    <div class="timeline-node-card">
+                        <span class="timeline-node-ghost-num">01</span>
+                        <div class="relative z-10">
+                            <div class="timeline-node-icon w-12 h-12 rounded-xl bg-primary/15 flex items-center justify-center mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Diagnóstico</h3>
+                            <p class="text-sm text-silver light:text-navy/60">Analizamos tu situación actual y detectamos oportunidades de mejora concretas, sin suposiciones.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-node-dot left-1/2 -translate-x-1/2 hidden md:block"></div>
+                    <div class="hidden md:block"></div>
+                </div>
+
+                <div class="timeline-node reveal-on-scroll md:grid md:grid-cols-2 md:gap-12 md:items-center">
+                    <div class="hidden md:block"></div>
+                    <div class="timeline-node-dot left-1/2 -translate-x-1/2 hidden md:block"></div>
+                    <div class="timeline-node-card">
+                        <span class="timeline-node-ghost-num">02</span>
+                        <div class="relative z-10">
+                            <div class="timeline-node-icon w-12 h-12 rounded-xl bg-primary/15 flex items-center justify-center mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Propuesta</h3>
+                            <p class="text-sm text-silver light:text-navy/60">Diseñamos una solución a medida, con alcance, tiempos y costos claros desde el inicio.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-node reveal-on-scroll md:grid md:grid-cols-2 md:gap-12 md:items-center">
+                    <div class="timeline-node-card">
+                        <span class="timeline-node-ghost-num">03</span>
+                        <div class="relative z-10">
+                            <div class="timeline-node-icon w-12 h-12 rounded-xl bg-primary/15 flex items-center justify-center mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Desarrollo</h3>
+                            <p class="text-sm text-silver light:text-navy/60">Construimos e implementamos con avances visibles y comunicación constante contigo.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-node-dot left-1/2 -translate-x-1/2 hidden md:block"></div>
+                    <div class="hidden md:block"></div>
+                </div>
+
+                <div class="timeline-node reveal-on-scroll md:grid md:grid-cols-2 md:gap-12 md:items-center">
+                    <div class="hidden md:block"></div>
+                    <div class="timeline-node-dot left-1/2 -translate-x-1/2 hidden md:block"></div>
+                    <div class="timeline-node-card">
+                        <span class="timeline-node-ghost-num">04</span>
+                        <div class="relative z-10">
+                            <div class="timeline-node-icon w-12 h-12 rounded-xl bg-primary/15 flex items-center justify-center mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Soporte</h3>
+                            <p class="text-sm text-silver light:text-navy/60">Acompañamos post-lanzamiento para que tu solución siga funcionando sin sorpresas.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Tecnologías ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy py-20 section-divider overflow-hidden">
+    <div class="max-w-5xl mx-auto text-center px-8 mb-12">
+        <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5 reveal-on-scroll">STACK TECNOLÓGICO</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold mb-4 gradient-heading reveal-on-scroll">Tecnologías que usamos</h2>
+        <p class="text-silver light:text-navy/60 text-sm reveal-on-scroll">Elegimos la herramienta correcta para cada proyecto, no la más de moda.</p>
+    </div>
+
+    <div class="tech-marquee reveal-on-scroll">
+        <div class="tech-marquee-track">
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Python</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Flask / Django</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>JavaScript</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>React</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Node.js</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>PostgreSQL</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>AWS</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Docker</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Tailwind CSS</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Git / GitHub</span>
+            <!-- Duplicado para loop infinito -->
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Python</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Flask / Django</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>JavaScript</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>React</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Node.js</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>PostgreSQL</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>AWS</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Docker</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Tailwind CSS</span>
+            <span class="tech-badge-big"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Git / GitHub</span>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Beneficios ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-24 section-divider">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">POR QUÉ NOSOTROS</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold gradient-heading">Beneficios de trabajar con NovaByte</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="benefit-card-v2 reveal-on-scroll bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-7">
+                <span class="benefit-card-v2-num">01</span>
+                <div class="relative z-10">
+                    <div class="benefit-card-v2-icon w-14 h-14 rounded-xl bg-primary/15 flex items-center justify-center mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Calidad garantizada</h3>
+                    <p class="text-xs text-silver light:text-navy/60">Cada entrega pasa por pruebas antes de llegar a tus manos.</p>
+                </div>
+            </div>
+            <div class="benefit-card-v2 reveal-on-scroll bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-7">
+                <span class="benefit-card-v2-num">02</span>
+                <div class="relative z-10">
+                    <div class="benefit-card-v2-icon w-14 h-14 rounded-xl bg-primary/15 flex items-center justify-center mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Tiempos claros</h3>
+                    <p class="text-xs text-silver light:text-navy/60">Plazos definidos desde el inicio, sin retrasos sorpresa.</p>
+                </div>
+            </div>
+            <div class="benefit-card-v2 reveal-on-scroll bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-7">
+                <span class="benefit-card-v2-num">03</span>
+                <div class="relative z-10">
+                    <div class="benefit-card-v2-icon w-14 h-14 rounded-xl bg-primary/15 flex items-center justify-center mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Soporte continuo</h3>
+                    <p class="text-xs text-silver light:text-navy/60">No desaparecemos después de la entrega, seguimos contigo.</p>
+                </div>
+            </div>
+            <div class="benefit-card-v2 reveal-on-scroll bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-7">
+                <span class="benefit-card-v2-num">04</span>
+                <div class="relative z-10">
+                    <div class="benefit-card-v2-icon w-14 h-14 rounded-xl bg-primary/15 flex items-center justify-center mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">Trato cercano</h3>
+                    <p class="text-xs text-silver light:text-navy/60">Hablas directo con quien desarrolla, sin intermediarios.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Planes (referencial) ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 section-divider">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-4 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">PLANES REFERENCIALES</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold mb-3 gradient-heading">Paquetes de Consultoría</h2>
+            <p class="text-silver light:text-navy/60 text-sm max-w-lg mx-auto">Cada proyecto es distinto — estos planes son un punto de partida. Cotizamos según tu necesidad real.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 mt-12">
+            <div class="plan-card reveal-on-scroll bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-2xl p-8">
+                <h3 class="font-semibold text-lg mb-1">Básico</h3>
+                <p class="text-xs text-silver light:text-navy/60 mb-5">Para proyectos pequeños o validación de idea</p>
+                <p class="text-3xl font-bold font-display text-cyan light:text-primary mb-6">Desde S/ ***</p>
+                <ul class="space-y-2 text-sm mb-8">
+                    <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> 1 servicio core</li>
+                    <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Soporte por correo</li>
+                    <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Entrega en 2-4 semanas</li>
+                </ul>
+                <a href="{{ url_for('contacto') }}" class="block text-center border border-cyan/40 light:border-primary/40 text-cyan light:text-primary rounded-lg py-2.5 font-semibold text-sm hover:bg-cyan/10 transition">Cotizar</a>
+            </div>
+
+            <div class="plan-card is-featured reveal-on-scroll bg-primary/10 border-2 border-primary rounded-2xl p-8 relative">
+                <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">Recomendado</span>
+                <h3 class="font-semibold text-lg mb-1">Profesional</h3>
+                <p class="text-xs text-silver light:text-navy/60 mb-5">Para empresas en crecimiento</p>
+                <p class="text-3xl font-bold font-display text-cyan light:text-primary mb-6">Desde S/ ***</p>
+                <ul class="space-y-2 text-sm mb-8">
+                    <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Hasta 3 servicios combinados</li>
+                    <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Soporte prioritario</li>
+                    <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Reunión mensual de seguimiento</li>
+                </ul>
+                <a href="{{ url_for('contacto') }}" class="block text-center bg-primary hover:bg-cyan text-white rounded-lg py-2.5 font-semibold text-sm transition">Cotizar</a>
+            </div>
+
+            <div class="plan-card reveal-on-scroll bg-white/5 light:bg-silver-light/30 border border-silver/20 light:border-navy/10 rounded-2xl p-8">
+                <h3 class="font-semibold text-lg mb-1">Empresarial</h3>
+                <p class="text-xs text-silver light:text-navy/60 mb-5">Para operaciones complejas</p>
+                <p class="text-3xl font-bold font-display text-cyan light:text-primary mb-6">A medida</p>
+                <ul class="space-y-2 text-sm mb-8">
+                    <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Todos los servicios</li>
+                    <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Soporte 24/7</li>
+                    <li class="flex items-center gap-2"><svg class="text-cyan light:text-primary shrink-0" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Gerente de cuenta dedicado</li>
+                </ul>
+                <a href="{{ url_for('contacto') }}" class="block text-center border border-cyan/40 light:border-primary/40 text-cyan light:text-primary rounded-lg py-2.5 font-semibold text-sm hover:bg-cyan/10 transition">Contactar</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Métricas ===== -->
+<!-- ===== Métricas ===== -->
+<section class="grid-bg bg-white/[0.02] light:bg-silver-light/20 px-8 py-20 section-divider">
+    <div class="max-w-5xl mx-auto flex flex-wrap justify-around gap-y-10">
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <div class="metric-block-v2-icon w-10 h-10 mx-auto mb-3 rounded-lg bg-cyan/10 light:bg-primary/10 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="98">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">% satisfacción en entregas</p>
+        </div>
+        <div class="metric-divider-v hidden sm:block"></div>
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <div class="metric-block-v2-icon w-10 h-10 mx-auto mb-3 rounded-lg bg-cyan/10 light:bg-primary/10 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="24">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">Horas de respuesta promedio</p>
+        </div>
+        <div class="metric-divider-v hidden sm:block"></div>
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <div class="metric-block-v2-icon w-10 h-10 mx-auto mb-3 rounded-lg bg-cyan/10 light:bg-primary/10 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="3">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">Servicios especializados</p>
+        </div>
+        <div class="metric-divider-v hidden sm:block"></div>
+        <div class="metric-block-v2 reveal-on-scroll text-center px-4">
+            <div class="metric-block-v2-icon w-10 h-10 mx-auto mb-3 rounded-lg bg-cyan/10 light:bg-primary/10 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <p class="about-stat-number text-4xl font-bold font-display text-cyan light:text-primary" data-target="100">0</p>
+            <p class="text-xs text-silver light:text-navy/60 mt-2">% código documentado</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Testimonios ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-24">
+    <div class="max-w-3xl mx-auto text-center">
+        <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5 reveal-on-scroll">TESTIMONIOS</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold mb-4 gradient-heading reveal-on-scroll">Lo que dicen de nosotros</h2>
+        <p class="text-silver light:text-navy/60 text-sm mb-14 reveal-on-scroll">Ejemplos representativos — se actualizarán con casos reales conforme avancen los proyectos.</p>
+
+        <div class="relative min-h-[260px] reveal-on-scroll">
+            <div class="testimonial-card testimonial-card-v2 bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-8 sm:p-10">
+                <div class="testimonial-stars flex justify-center gap-1 mb-5">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                </div>
+                <p class="text-base sm:text-xl leading-relaxed mb-8">"El equipo entendió exactamente lo que necesitábamos y lo entregó dentro del plazo acordado. La comunicación fue clara en todo momento."</p>
+                <div class="flex items-center justify-center gap-3">
+                    <div class="testimonial-avatar">CP</div>
+                    <div class="text-left">
+                        <p class="font-semibold text-sm">Cliente PYME</p>
+                        <p class="text-xs text-silver light:text-navy/60">Sector comercio, Lima</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card testimonial-card-v2 bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-8 sm:p-10" style="display:none;">
+                <div class="testimonial-stars flex justify-center gap-1 mb-5">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                </div>
+                <p class="text-base sm:text-xl leading-relaxed mb-8">"La migración a la nube redujo nuestros costos de infraestructura sin afectar el rendimiento del sistema. Muy recomendables."</p>
+                <div class="flex items-center justify-center gap-3">
+                    <div class="testimonial-avatar">CE</div>
+                    <div class="text-left">
+                        <p class="font-semibold text-sm">Cliente Empresarial</p>
+                        <p class="text-xs text-silver light:text-navy/60">Sector logística, Cañete</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card testimonial-card-v2 bg-white/5 light:bg-silver-light/30 border border-silver/10 light:border-navy/10 rounded-2xl p-8 sm:p-10" style="display:none;">
+                <div class="testimonial-stars flex justify-center gap-1 mb-5">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 17 5.5 21 7.5 13.5 2 9 9 9 12 2"/></svg>
+                </div>
+                <p class="text-base sm:text-xl leading-relaxed mb-8">"Nos ayudaron a automatizar un proceso que nos tomaba días de trabajo manual. Ahora se resuelve en minutos."</p>
+                <div class="flex items-center justify-center gap-3">
+                    <div class="testimonial-avatar">CS</div>
+                    <div class="text-left">
+                        <p class="font-semibold text-sm">Cliente Startup</p>
+                        <p class="text-xs text-silver light:text-navy/60">Sector servicios, Lima</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex items-center justify-center gap-4 mt-8 reveal-on-scroll">
+            <button id="testimonial-prev" class="testimonial-nav-btn w-9 h-9 rounded-full bg-white/5 light:bg-silver-light/40 border border-silver/20 light:border-navy/10 flex items-center justify-center" aria-label="Anterior">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="flex gap-2 text-cyan light:text-primary">
+                <span class="testimonial-dot is-active"></span>
+                <span class="testimonial-dot"></span>
+                <span class="testimonial-dot"></span>
+            </div>
+            <button id="testimonial-next" class="testimonial-nav-btn w-9 h-9 rounded-full bg-white/5 light:bg-silver-light/40 border border-silver/20 light:border-navy/10 flex items-center justify-center" aria-label="Siguiente">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Comparativa ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-24 section-divider">
+    <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-14 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">COMPARATIVA</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold gradient-heading">¿Por qué una consultora y no un freelancer suelto?</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 reveal-on-scroll">
+            <div class="compare-card">
+                <h3 class="text-lg font-semibold text-silver light:text-navy/70 mb-6">Freelancer</h3>
+                <ul class="space-y-4">
+                    <li class="compare-row-item flex items-center gap-3 text-sm">
+                        <svg class="compare-cross shrink-0" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                        Sin respaldo si algo pasa
+                    </li>
+                    <li class="compare-row-item flex items-center gap-3 text-sm">
+                        <svg class="compare-cross shrink-0" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                        Sin contrato ni facturación formal
+                    </li>
+                    <li class="compare-row-item flex items-center gap-3 text-sm">
+                        <svg class="compare-cross shrink-0" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                        Un solo perfil, sin especialización
+                    </li>
+                    <li class="compare-row-item flex items-center gap-3 text-sm">
+                        <svg class="compare-cross shrink-0" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                        Soporte post-entrega incierto
+                    </li>
+                    <li class="compare-row-item flex items-center gap-3 text-sm">
+                        <svg class="compare-check shrink-0" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Precio competitivo
+                    </li>
+                </ul>
+            </div>
+
+            <div class="compare-card is-winner">
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="text-lg font-semibold text-cyan light:text-primary">NovaByte</h3>
+                    <span class="bg-primary text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">Recomendado</span>
+                </div>
+                <ul class="space-y-4">
+                    <li class="compare-row-item flex items-center gap-3 text-sm font-medium">
+                        <svg class="compare-check shrink-0" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Respaldo y continuidad garantizados
+                    </li>
+                    <li class="compare-row-item flex items-center gap-3 text-sm font-medium">
+                        <svg class="compare-check shrink-0" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Contrato y facturación formal
+                    </li>
+                    <li class="compare-row-item flex items-center gap-3 text-sm font-medium">
+                        <svg class="compare-check shrink-0" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Equipo con roles especializados
+                    </li>
+                    <li class="compare-row-item flex items-center gap-3 text-sm font-medium">
+                        <svg class="compare-check shrink-0" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Soporte post-entrega estructurado
+                    </li>
+                    <li class="compare-row-item flex items-center gap-3 text-sm font-medium">
+                        <svg class="compare-check shrink-0" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Precio competitivo local
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Garantía ===== -->
+<section class="grid-bg bg-white/[0.02] light:bg-silver-light/20 px-8 py-24 section-divider">
+    <div class="max-w-3xl mx-auto text-center">
+        <div class="guarantee-seal mx-auto mb-8 reveal-on-scroll">
+            <div class="guarantee-seal-ring"></div>
+            <div class="absolute inset-2 rounded-full bg-primary/15 border border-cyan/30 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+        </div>
+
+        <h2 class="font-display text-2xl sm:text-3xl font-bold mb-4 text-silver-light light:text-navy reveal-on-scroll">
+            Garantía de corrección <span class="guarantee-highlight">post-entrega</span>
+        </h2>
+        <p class="text-silver light:text-navy/60 text-sm leading-relaxed max-w-lg mx-auto mb-14 reveal-on-scroll">
+            Si algo no funciona como se acordó dentro de los primeros <span class="guarantee-highlight font-semibold">30 días</span> tras la entrega, lo corregimos sin costo adicional.
+        </p>
+
+        <div class="reveal-on-scroll relative grid grid-cols-3 gap-4 max-w-xl mx-auto">
+            <div class="absolute top-6 left-[16.5%] right-[16.5%] h-px bg-silver/15 light:bg-navy/10 hidden sm:block">
+                <div class="guarantee-process-connector h-px bg-cyan light:bg-primary"></div>
+            </div>
+
+            <div class="guarantee-process-step relative z-10 text-center">
+                <div class="w-12 h-12 mx-auto rounded-full bg-navy light:bg-white border-2 border-cyan/40 light:border-primary/40 flex items-center justify-center mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <p class="text-xs font-semibold text-silver-light light:text-navy">1. Reportas</p>
+                <p class="text-[11px] text-silver light:text-navy/60 mt-1">Nos cuentas qué no funciona como debería</p>
+            </div>
+
+            <div class="guarantee-process-step relative z-10 text-center">
+                <div class="w-12 h-12 mx-auto rounded-full bg-navy light:bg-white border-2 border-cyan/40 light:border-primary/40 flex items-center justify-center mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                </div>
+                <p class="text-xs font-semibold text-silver-light light:text-navy">2. Revisamos</p>
+                <p class="text-[11px] text-silver light:text-navy/60 mt-1">Analizamos el caso en menos de 48 horas</p>
+            </div>
+
+            <div class="guarantee-process-step relative z-10 text-center">
+                <div class="w-12 h-12 mx-auto rounded-full bg-navy light:bg-white border-2 border-cyan/40 light:border-primary/40 flex items-center justify-center mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan light:text-primary"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <p class="text-xs font-semibold text-silver-light light:text-navy">3. Corregimos</p>
+                <p class="text-[11px] text-silver light:text-navy/60 mt-1">Sin costo adicional para ti</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-24 section-divider">
+    <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-14 reveal-on-scroll">
+            <span class="inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-5">DUDAS FRECUENTES</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold gradient-heading">Preguntas Frecuentes</h2>
+        </div>
+
+        <div class="reveal-on-scroll">
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Cuánto tiempo toma un proyecto típico?</h3>
+                    <span class="faq-icon-circle">
+                        <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </div>
+                <div class="faq-answer">
+                    <p class="text-sm text-silver light:text-navy/60 pt-0">Depende del alcance, pero la mayoría de proyectos toman entre 3 y 8 semanas desde el diagnóstico hasta la entrega.</p>
+                </div>
+            </div>
+
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Trabajan con empresas fuera de Cañete?</h3>
+                    <span class="faq-icon-circle">
+                        <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </div>
+                <div class="faq-answer">
+                    <p class="text-sm text-silver light:text-navy/60 pt-0">Sí, trabajamos de forma remota con empresas de todo el Perú, con reuniones virtuales periódicas.</p>
+                </div>
+            </div>
+
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Qué pasa si necesito cambios después de la entrega?</h3>
+                    <span class="faq-icon-circle">
+                        <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </div>
+                <div class="faq-answer">
+                    <p class="text-sm text-silver light:text-navy/60 pt-0">Ofrecemos soporte y mantenimiento continuo bajo un plan mensual, o ajustes puntuales cotizados por separado.</p>
+                </div>
+            </div>
+
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Cómo se maneja el pago?</h3>
+                    <span class="faq-icon-circle">
+                        <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </div>
+                <div class="faq-answer">
+                    <p class="text-sm text-silver light:text-navy/60 pt-0">Generalmente en 2 partes: un adelanto al iniciar el proyecto y el saldo contra entrega, aunque es negociable según el caso.</p>
+                </div>
+            </div>
+
+            <div class="faq-item faq-item-v2 px-4 -mx-4 rounded-lg">
+                <div class="faq-question flex items-center justify-between gap-4 py-5">
+                    <h3 class="font-semibold">¿Puedo combinar varios servicios?</h3>
+                    <span class="faq-icon-circle">
+                        <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </span>
+                </div>
+                <div class="faq-answer">
+                    <p class="text-sm text-silver light:text-navy/60 pt-0">Claro, muchos clientes combinan Consultoría + Desarrollo, o Desarrollo + Cloud según lo que necesite el proyecto.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CTA final ===== -->
+<section class="bg-navy light:bg-white text-silver-light light:text-navy px-8 py-20 section-divider">
+    <div class="max-w-2xl mx-auto text-center reveal-on-scroll">
+        <p class="text-silver light:text-navy/70 mb-4">¿No encuentras lo que buscas? Cuéntanos qué necesita tu empresa.</p>
+        <a href="{{ url_for('contacto') }}" class="inline-block bg-primary text-silver-light light:text-white px-8 py-3 rounded-lg font-semibold hover:bg-cyan transition btn-lift">
+            Hablemos de tu proyecto
+        </a>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/scroll-reveal.js') }}"></script>
+<script src="{{ url_for('static', filename='js/wavefield.js') }}"></script>
+<script src="{{ url_for('static', filename='js/faq-accordion.js') }}"></script>
+<script src="{{ url_for('static', filename='js/testimonial-carousel.js') }}"></script>
+<script src="{{ url_for('static', filename='js/counter-animation.js') }}"></script>
+{% endblock %}

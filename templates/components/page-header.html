@@ -1,0 +1,32 @@
+{% macro page_header(key, badge, title, subtitle, tags=[], cta_text=none, cta_endpoint=none) %}
+<section class="relative bg-navy light:bg-white text-silver-light light:text-navy min-h-[85vh] flex items-center justify-center text-center px-8 overflow-hidden transition-colors duration-300">
+    <div class="absolute inset-0 opacity-[0.04] light:opacity-[0.05] pointer-events-none" style="background-image: radial-gradient(circle, currentColor 1px, transparent 1px); background-size: 32px 32px;"></div>
+
+    <div class="relative z-10 max-w-2xl mx-auto">
+        <span class="page-header-badge inline-flex items-center gap-2 border border-silver/30 light:border-navy/20 rounded-full px-4 py-1.5 text-xs tracking-widest text-silver light:text-navy/60 mb-6">
+            <span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>
+            <span data-i18n="page_{{ key }}_badge">{{ badge }}</span>
+        </span>
+        <h1 class="page-header-title font-display text-4xl sm:text-6xl font-bold mb-5 leading-tight tracking-tight" data-i18n="page_{{ key }}_title">{{ title }}</h1>
+        <p class="page-header-subtitle text-silver light:text-navy/70 text-lg{% if cta_text %} mb-10{% endif %}" data-i18n="page_{{ key }}_subtitle">{{ subtitle }}</p>
+
+        {% if cta_text %}
+        <a href="{{ url_for(cta_endpoint) }}" class="inline-block bg-primary text-silver-light light:text-white px-8 py-4 rounded-lg font-semibold hover:bg-cyan transition btn-lift" data-i18n="page_{{ key }}_cta">{{ cta_text }}</a>
+        {% endif %}
+
+        {% if tags %}
+        <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-10 text-xs tracking-widest text-silver light:text-navy/60 uppercase">
+            {% for tag in tags %}
+            <span data-i18n="page_{{ key }}_tag_{{ loop.index }}">{{ tag }}</span>
+            {% if not loop.last %}<span class="text-cyan/40 light:text-cyan">•</span>{% endif %}
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+
+    <button type="button" class="scroll-hint-btn scroll-indicator absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-silver light:text-navy/50 hover:text-cyan light:hover:text-primary transition z-10" aria-label="Bajar">
+        <span class="text-[10px] tracking-[0.2em] uppercase" data-i18n="hero_scroll">Deslizar</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+    </button>
+</section>
+{% endmacro %}

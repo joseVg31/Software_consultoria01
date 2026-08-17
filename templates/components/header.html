@@ -1,0 +1,107 @@
+<header class="bg-navy light:bg-white fixed top-0 w-full z-50 border-b border-silver/10 light:border-navy/10 transition-colors duration-300">
+
+        <!-- ============ NAV MÓVIL (debajo de md) ============ -->
+        <nav class="flex md:hidden items-center justify-between px-3 py-3 gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+                <button id="menu-btn-mobile" class="menu-trigger shrink-0 flex items-center gap-2 text-silver-light light:text-navy border border-silver/30 light:border-navy/20 rounded-full px-3 py-1.5 hover:border-cyan hover:text-cyan light:hover:text-primary transition">
+                    <span class="menu-icon text-lg leading-none">☰</span>
+                </button>
+                <a href="{{ url_for('inicio') }}" class="shrink-0 logo-link">
+                    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="NovaByte Technologies" class="h-9 object-contain light:hidden logo-animated">
+                    <img src="{{ url_for('static', filename='images/logo2.png') }}" alt="NovaByte Technologies" class="h-9 object-contain hidden light:block logo-animated">
+                </a>
+            </div>
+
+            <div class="flex items-center gap-2 shrink-0">
+                <a href="{{ url_for('contacto') }}" class="text-[10px] tracking-wide font-semibold text-cyan light:text-primary hover:text-primary light:hover:text-cyan transition border border-cyan/40 light:border-primary/40 rounded-full px-2.5 py-1.5 whitespace-nowrap btn-shine" data-i18n="nav_contactanos">CONTÁCTANOS</a>
+
+                <button class="theme-toggle flex items-center justify-center text-silver-light light:text-navy border border-silver/30 light:border-navy/20 rounded-full w-8 h-8 hover:border-cyan light:hover:border-primary hover:text-cyan light:hover:text-primary transition" aria-label="Cambiar modo claro/oscuro">
+                    <svg class="theme-icon-sun hidden" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <svg class="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+
+                <div class="relative">
+                    <button id="lang-btn" class="flex items-center gap-1 text-xs tracking-widest text-silver-light light:text-navy font-semibold border border-silver/30 light:border-navy/20 rounded-full px-2.5 py-1.5 hover:border-cyan hover:text-cyan light:hover:text-primary transition">
+                        <span id="lang-current">ES</span>
+                        <span class="text-[10px]">▾</span>
+                    </button>
+                    <div id="lang-menu" class="hidden absolute right-0 mt-2 w-28 bg-navy light:bg-white border border-silver/20 light:border-navy/10 rounded-lg shadow-xl overflow-hidden z-50">
+                        <button type="button" data-lang="ES" class="lang-option w-full text-left px-3 py-2 text-xs font-semibold hover:bg-white/5 light:hover:bg-silver-light/50 transition"></button>
+                        <button type="button" data-lang="EN" class="lang-option w-full text-left px-3 py-2 text-xs font-semibold hover:bg-white/5 light:hover:bg-silver-light/50 transition"></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- ============ NAV PC (md y superior) ============ -->
+        <nav class="hidden md:grid grid-cols-3 items-center px-8 py-4">
+            <div class="justify-self-start flex items-center gap-4">
+                <button id="menu-btn-desktop" class="menu-trigger flex items-center text-silver-light light:text-navy border border-silver/30 light:border-navy/20 rounded-full px-3 py-1.5 hover:border-cyan hover:text-cyan light:hover:text-primary transition">
+                    <span class="menu-icon text-lg leading-none">☰</span>
+                </button>
+                <a href="{{ url_for('inicio') }}" class="logo-link">
+                    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="NovaByte Technologies" class="h-14 object-contain light:hidden logo-animated">
+                    <img src="{{ url_for('static', filename='images/logo2.png') }}" alt="NovaByte Technologies" class="h-14 object-contain hidden light:block logo-animated">
+                </a>
+            </div>
+
+            <span class="justify-self-center"></span>
+
+            <div class="justify-self-end flex items-center gap-4">
+                <a href="{{ url_for('contacto') }}" class="text-xs tracking-widest font-semibold text-cyan light:text-primary hover:text-primary light:hover:text-cyan transition border border-cyan/40 light:border-primary/40 rounded-full px-4 py-1.5 whitespace-nowrap btn-shine" data-i18n="nav_contactanos">CONTÁCTANOS</a>
+
+                <button class="theme-toggle flex items-center justify-center text-silver-light light:text-navy border border-silver/30 light:border-navy/20 rounded-full w-9 h-9 hover:border-cyan light:hover:border-primary hover:text-cyan light:hover:text-primary transition" aria-label="Cambiar modo claro/oscuro">
+                    <svg class="theme-icon-sun hidden" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <svg class="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+
+                <div class="relative">
+                    <button id="lang-btn-desktop" class="flex items-center gap-1 text-xs tracking-widest text-silver-light light:text-navy font-semibold border border-silver/30 light:border-navy/20 rounded-full px-3 py-1.5 hover:border-cyan hover:text-cyan light:hover:text-primary transition">
+                        <span class="lang-current-desktop">ES</span>
+                        <span class="text-[10px]">▾</span>
+                    </button>
+                    <div id="lang-menu-desktop" class="hidden absolute right-0 mt-2 w-32 bg-navy light:bg-white border border-silver/20 light:border-navy/10 rounded-lg shadow-xl overflow-hidden z-50">
+                        <button type="button" data-lang="ES" class="lang-option-desktop w-full text-left px-4 py-2 text-xs font-semibold hover:bg-white/5 light:hover:bg-silver-light/50 transition"></button>
+                        <button type="button" data-lang="EN" class="lang-option-desktop w-full text-left px-4 py-2 text-xs font-semibold hover:bg-white/5 light:hover:bg-silver-light/50 transition"></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div id="menu-overlay" class="hidden fixed inset-x-0 bottom-0 top-[56px] md:top-[68px] bg-navy/90 light:bg-white/95 z-40"></div>
+
+        <div id="mobile-menu" class="hidden absolute top-full inset-x-0 bg-navy light:bg-white border-t border-cyan/20 light:border-navy/10 shadow-2xl z-40">
+
+            <div class="md:hidden flex flex-col px-6 pt-6 pb-4">
+                <a href="{{ url_for('inicio') }}" class="menu-link text-xl font-bold py-4 border-b border-silver/10 light:border-navy/10 {{ 'text-cyan light:text-primary' if request.endpoint == 'inicio' else 'text-silver-light light:text-navy hover:text-cyan light:hover:text-primary' }} transition" data-i18n="nav_inicio">Inicio</a>
+                <a href="{{ url_for('servicios') }}" class="menu-link text-xl font-bold py-4 border-b border-silver/10 light:border-navy/10 {{ 'text-cyan light:text-primary' if request.endpoint == 'servicios' else 'text-silver-light light:text-navy hover:text-cyan light:hover:text-primary' }} transition" data-i18n="nav_servicios">Servicios</a>
+                <a href="{{ url_for('soluciones') }}" class="menu-link text-xl font-bold py-4 border-b border-silver/10 light:border-navy/10 {{ 'text-cyan light:text-primary' if request.endpoint == 'soluciones' else 'text-silver-light light:text-navy hover:text-cyan light:hover:text-primary' }} transition" data-i18n="nav_soluciones">Soluciones</a>
+                <a href="{{ url_for('noticias') }}" class="menu-link text-xl font-bold py-4 border-b border-silver/10 light:border-navy/10 {{ 'text-cyan light:text-primary' if request.endpoint == 'noticias' else 'text-silver-light light:text-navy hover:text-cyan light:hover:text-primary' }} transition" data-i18n="nav_noticias">Noticias</a>
+                <a href="{{ url_for('nosotros') }}" class="menu-link text-xl font-bold py-4 {{ 'text-cyan light:text-primary' if request.endpoint == 'nosotros' else 'text-silver-light light:text-navy hover:text-cyan light:hover:text-primary' }} transition" data-i18n="nav_nosotros">Nosotros</a>
+            </div>
+
+            <div class="hidden md:flex items-center justify-center gap-14 py-7">
+                <a href="{{ url_for('inicio') }}" class="menu-link menu-link-underline text-sm font-semibold tracking-[0.15em] uppercase pb-1 {{ 'text-cyan light:text-primary is-active' if request.endpoint == 'inicio' else 'text-silver-light light:text-navy hover:text-cyan light:hover:text-primary' }} transition-colors duration-200" data-i18n="nav_inicio">Inicio</a>
+                <span class="w-1 h-1 rounded-full bg-silver/30 light:bg-navy/20"></span>
+                <a href="{{ url_for('servicios') }}" class="menu-link menu-link-underline text-sm font-semibold tracking-[0.15em] uppercase pb-1 {{ 'text-cyan light:text-primary is-active' if request.endpoint == 'servicios' else 'text-silver-light light:text-navy hover:text-cyan light:hover:text-primary' }} transition-colors duration-200" data-i18n="nav_servicios">Servicios</a>
+                <span class="w-1 h-1 rounded-full bg-silver/30 light:bg-navy/20"></span>
+                <a href="{{ url_for('soluciones') }}" class="menu-link menu-link-underline text-sm font-semibold tracking-[0.15em] uppercase pb-1 {{ 'text-cyan light:text-primary is-active' if request.endpoint == 'soluciones' else 'text-silver-light light:text-navy hover:text-cyan light:hover:text-primary' }} transition-colors duration-200" data-i18n="nav_soluciones">Soluciones</a>
+                <span class="w-1 h-1 rounded-full bg-silver/30 light:bg-navy/20"></span>
+                <a href="{{ url_for('noticias') }}" class="menu-link menu-link-underline text-sm font-semibold tracking-[0.15em] uppercase pb-1 {{ 'text-cyan light:text-primary is-active' if request.endpoint == 'noticias' else 'text-silver-light light:text-navy hover:text-cyan light:hover:text-primary' }} transition-colors duration-200" data-i18n="nav_noticias">Noticias</a>
+                <span class="w-1 h-1 rounded-full bg-silver/30 light:bg-navy/20"></span>
+                <a href="{{ url_for('nosotros') }}" class="menu-link menu-link-underline text-sm font-semibold tracking-[0.15em] uppercase pb-1 {{ 'text-cyan light:text-primary is-active' if request.endpoint == 'nosotros' else 'text-silver-light light:text-navy hover:text-cyan light:hover:text-primary' }} transition-colors duration-200" data-i18n="nav_nosotros">Nosotros</a>
+            </div>
+
+            <div class="flex justify-center gap-6 pb-6 md:pb-8 text-silver light:text-navy/60 border-t border-silver/10 light:border-navy/10 mx-8 pt-5">
+                <a href="https://instagram.com" target="_blank" class="hover:text-cyan light:hover:text-primary transition" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+                <a href="https://facebook.com" target="_blank" class="hover:text-cyan light:hover:text-primary transition" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a href="https://wa.me/" target="_blank" class="hover:text-cyan light:hover:text-primary transition" aria-label="WhatsApp">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </a>
+            </div>
+        </div>
+    </header>
